@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">ركضة الذهب</string>
+    <string name="game_subtitle">اجمع العملات وتفادَ العقبات عبر ٣ مسارات</string>
+    <string name="btn_play">ابدأ الجري</string>
+    <string name="btn_play_again">العب مرة أخرى</string>
+    <string name="btn_resume">متابعة</string>
+    <string name="btn_restart">إعادة البدء</string>
+    <string name="btn_home">الرئيسية</string>
+    <string name="btn_skins">الأزياء</string>
+    <string name="btn_close">إغلاق</string>
+    <string name="btn_equip">تجهيز</string>
+    <string name="label_equipped">مُجهَّز</string>
+    <string name="label_unlock_cost">%1$d عملة</string>
+    <string name="label_best_score">أفضل رقم</string>
+    <string name="label_score">النقاط</string>
+    <string name="label_distance">المسافة</string>
+    <string name="label_distance_meters">%1$d م</string>
+    <string name="label_coins">العملات</string>
+    <string name="label_total_coins">الرصيد</string>
+    <string name="label_new_record">رقم قياسي جديد!</string>
+    <string name="title_paused">توقف مؤقت</string>
+    <string name="title_game_over">انتهت الجولة!</string>
+    <string name="title_skins">أزياء العدّاء</string>
+    <string name="subtitle_skins">استبدل عملاتك بمظاهر جديدة للبطل</string>
+    <string name="label_touch_buttons">أزرار التحكم على الشاشة</string>
+    <string name="label_sound">المؤثرات الصوتية</string>
+    <string name="label_combo">×%1$d</string>
+    <string name="label_shield">درع</string>
+    <string name="label_magnet">مغناطيس</string>
+    <string name="label_speed">السرعة</string>
+
+    <!-- Obstacle & Control hints -->
+    <string name="hint_jump">اسحب لأعلى للقفز</string>
+    <string name="hint_roll">اسحب لأسفل للتدحرج</string>
+    <string name="hint_lanes">اسحب يمين أو شمال</string>
+    <string name="tip_low">اقفز!</string>
+    <string name="tip_high">تدحرج!</string>
+    <string name="tip_wall">راوغ!</string>
+    <string name="tip_shield_break">حماك الدرع!</string>
+    <string name="tip_magnet_on">مغناطيس العملات!</string>
+    <string name="tip_shield_on">درع الحماية!</string>
+
+    <!-- Crash reasons -->
+    <string name="crash_barrier">اصطدمت بالحاجز المنخفض — اقفز فوقه!</string>
+    <string name="crash_overhead">اصطدمت بالبوابة العلوية — تدحرج تحتها!</string>
+    <string name="crash_block">اصطدمت بالكتلة — اكسر يمين أو شمال!</string>
+
+    <!-- Skin names -->
+    <string name="skin_golden_name">المظهر الأصلي</string>
+    <string name="skin_golden_desc">صورتك الطبيعية بدون هالة إضافية</string>
+    <string name="skin_nile_name">هالة النيل</string>
+    <string name="skin_nile_desc">هالة فيروزية متوهجة حول صورتك أثناء الجري</string>
+    <string name="skin_sunset_name">هالة الغروب</string>
+    <string name="skin_sunset_desc">توهج ذهبي وبنفسجي يرافقك على المسار</string>
+    <string name="skin_obsidian_name">طاقة الليل</string>
+    <string name="skin_obsidian_desc">هالة كهرمانية وزرقاء عالية التوهج</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_hero_background">خلفية طريق ثلاثي المسارات عند الغروب مع أهرامات ونخيل وعملات ذهبية</string>
+    <string name="cd_player_avatar">صورة الشخصية المختارة للعب</string>
+    <string name="cd_pause">إيقاف اللعبة مؤقتاً</string>
+    <string name="cd_sound_on">كتم الصوت</string>
+    <string name="cd_sound_off">تشغيل الصوت</string>
+    <string name="cd_controls_toggle">تبديل أزرار اللمس</string>
+    <string name="cd_move_left">تحرك لليسار</string>
+    <string name="cd_move_right">تحرك لليمين</string>
+    <string name="cd_jump">اقفز</string>
+    <string name="cd_roll">تدحرج</string>
+    <string name="cd_game_canvas">ساحة اللعب ثلاثية المسارات</string>
+</resources>
